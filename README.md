@@ -1,3 +1,5 @@
+
+
 哇靠百科server端源码
 ============
 
@@ -14,9 +16,9 @@
 * express
 * ejs
 
-如果没有以上全局包，进入项目目录，先执行如下命令，加载所有包依赖
+进入项目目录，执行以下命令加载所有包依赖：
 
-    npm install －g
+    npm install
 
 
 ## Server端基于NodeJS
